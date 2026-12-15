@@ -39,6 +39,8 @@ const projects = [
     alt: "Personal Portfolio screenshot",
     desc: "This site — built with HTML, CSS, and JS to showcase my skills, projects, and contact info.",
     tag: "Web Design",
+    live: "https://my-portfolio-xi-ten-66.vercel.app",
+    github: "https://github.com/SairaShafiq/my-portfolio",
   },
 ];
 
