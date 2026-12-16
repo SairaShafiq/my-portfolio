@@ -3,7 +3,7 @@ function Hero() {
       const [text, setText] = useState("");
 
   useEffect(() => {
-    const roles = ["Computer Science Student", "Web Developer", "Frontend developer"];
+    const roles = ["Computer Science Graduate", "Full Stack Web Developer", "MERN Stack Developer"];
     let r = 0, c = 0, deleting = false, timer;
 
     function typeLoop() {
@@ -40,7 +40,7 @@ function Hero() {
           <span className="cursor"></span>
         </div>
         <p className="bio">
-          CS student turning ideas into working web apps — my FYP, Starlight Marquee, handles bookings across three user roles: customers, hall admins, and superadmins.
+          CS graduate building full-stack web apps with React, Node.js, and MongoDB. My FYP, Starlight Marquee, handles bookings across three user roles: customers, hall admins, and superadmins.
         </p>
 
         <div className="socials">
